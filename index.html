@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+<style>
+
+.letters{
+    display: grid;
+    grid-template-columns: auto auto auto auto auto auto auto auto;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.key{
+    border: 2px solid black;
+    width: 40px;
+    height: 40px;
+    text-align: center;
+}
+
+</style>
+
+    <div id="textDiv"></div>
+
+<section class="letters">
+<div class="key" onclick="setLetter(this.innerHTML)">A</div>
+<div class="key" onclick="setLetter(this.innerHTML)">B</div>
+<div class="key" onclick="setLetter(this.innerHTML)">C</div>
+<div class="key" onclick="setLetter(this.innerHTML)">D</div>
+<div class="key" onclick="setLetter(this.innerHTML)">E</div>
+<div class="key" onclick="setLetter(this.innerHTML)">F</div>
+<div class="key" onclick="setLetter(this.innerHTML)">G</div>
+<div class="key" onclick="setLetter(this.innerHTML)">H</div>
+<div class="key" onclick="setLetter(this.innerHTML)">I</div>
+<div class="key" onclick="setLetter(this.innerHTML)">J</div>
+<div class="key" onclick="setLetter(this.innerHTML)">K</div>
+<div class="key" onclick="setLetter(this.innerHTML)">L</div>
+<div class="key" onclick="setLetter(this.innerHTML)">M</div>
+<div class="key" onclick="setLetter(this.innerHTML)">N</div>
+<div class="key" onclick="setLetter(this.innerHTML)">O</div>
+<div class="key" onclick="setLetter(this.innerHTML)">P</div>
+<div class="key" onclick="setLetter(this.innerHTML)">Q</div>
+<div class="key" onclick="setLetter(this.innerHTML)">R</div>
+<div class="key" onclick="setLetter(this.innerHTML)">S</div>
+<div class="key" onclick="setLetter(this.innerHTML)">T</div>
+<div class="key" onclick="setLetter(this.innerHTML)">U</div>
+<div class="key" onclick="setLetter(this.innerHTML)">V</div>
+<div class="key" onclick="setLetter(this.innerHTML)">W</div>
+<div class="key" onclick="setLetter(this.innerHTML)">X</div>
+<div class="key" onclick="setLetter(this.innerHTML)">Y</div>
+<div class="key" onclick="setLetter(this.innerHTML)">Z</div>
+<div class="key" onclick="setLetter(this.innerHTML)">Æ</div>
+<div class="key" onclick="setLetter(this.innerHTML)">Ø</div>
+<div class="key" onclick="setLetter(this.innerHTML)">Å</div>
+<div class="key" onclick="setLetter(' ')">Space</div>
+
+</section>
+
+<script>
+
+function setLetter(letter){
+document.getElementById('textDiv').innerHTML += letter;
+}
+
+</script>
+
+</body>
+</html>
